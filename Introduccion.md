@@ -6,7 +6,7 @@
 
 
 **Universidad Cooperativa de Colombia**  
-Área de Ingeniería de Software, Segundo Semestre
+Área de Calidad de Software, IV Semestre
 
 </div>
 ***
