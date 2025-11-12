@@ -10,7 +10,7 @@
 IV Semestre
 
 </div>
-## Integrantes
+### Integrantes
 
 ### - [Santiago Bustos López](mailto::santiago.bustos@campusucc.edu.co)
 
