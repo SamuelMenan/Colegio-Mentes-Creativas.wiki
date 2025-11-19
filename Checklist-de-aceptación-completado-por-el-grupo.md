@@ -40,19 +40,19 @@ El análisis global muestra que el proyecto cumple los objetivos de calidad plan
 
 Sin embargo, se identifican varias mejoras técnicas para futuras iteraciones:
 
-# **Optimizar el tamaño del build**
-# Reducir el peso de los bundles mediante ''code splitting'' e importaciones dinámicas para mejorar aún más los tiempos de carga.
+* **Optimizar el tamaño del build**
+Reducir el peso de los bundles mediante ''code splitting'' e importaciones dinámicas para mejorar aún más los tiempos de carga.
 
-# **Ampliar la cobertura de pruebas**
-# Incluir pruebas unitarias adicionales sobre componentes secundarios, eventos de usuario (clics, navegación) y manejo de errores en la interfaz.
+* **Ampliar la cobertura de pruebas**
+Incluir pruebas unitarias adicionales sobre componentes secundarios, eventos de usuario (clics, navegación) y manejo de errores en la interfaz.
 
-# **Automatizar pruebas de accesibilidad**
-# Integrar herramientas como ''axe-core'' o ''Pa11y CI'' al pipeline de GitHub Actions para verificar de forma continua el cumplimiento de **WCAG 2.1 AA**.
+* **Automatizar pruebas de accesibilidad**
+Integrar herramientas como ''axe-core'' o ''Pa11y CI'' al pipeline de GitHub Actions para verificar de forma continua el cumplimiento de **WCAG 2.1 AA**.
 
-# **Monitoreo post-despliegue**
-# Incorporar ''Vercel Analytics'' o ''Lighthouse CI'' para monitorear métricas como LCP, FID y CLS y detectar posibles regresiones de rendimiento.
+* **Monitoreo post-despliegue**
+Incorporar ''Vercel Analytics'' o ''Lighthouse CI'' para monitorear métricas como LCP, FID y CLS y detectar posibles regresiones de rendimiento.
 
-# **Pruebas de usabilidad con usuarios reales**
-# Realizar sesiones con estudiantes de 4.º y 5.º grado, observando su interacción real con la aplicación para ajustar textos, flujos y elementos visuales en función de su comportamiento y nivel de satisfacción.
+* **Pruebas de usabilidad con usuarios reales**
+Realizar sesiones con estudiantes de 4.º y 5.º grado, observando su interacción real con la aplicación para ajustar textos, flujos y elementos visuales en función de su comportamiento y nivel de satisfacción.
 
 Con estas mejoras, el proyecto puede evolucionar de una solución académica bien lograda a una **plataforma educativa altamente optimizada**, con un ciclo de calidad continuo y centrado en la experiencia de los estudiantes.
